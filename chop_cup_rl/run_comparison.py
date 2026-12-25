@@ -5,7 +5,7 @@ Trains all five agents on the same environment, evaluates periodically,
 and generates side-by-side comparison plots.
 
 Methods compared:
-  1. BEQRM      — Belief-Epistemic Q-learning for Reward Machines (epistemic obs + RM, flat actions)
+  1. BEQRM      — Belief-based Epistemic Q-Learning for Reward Machines (epistemic obs + RM, flat actions)
   2. BEQRM+PBRS — BEQRM with Potential-Based Reward Shaping (Ng et al., 1999)
   3. HRL      — Hierarchical RL with options (physical obs only, no RM)
   4. HRL-RM   — Hierarchical RL + epistemic obs + RM (best of both)

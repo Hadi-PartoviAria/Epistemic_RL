@@ -1,4 +1,4 @@
-"""BEQRM — Belief-Enhanced Q-Learning for Reward Machines (Three-Card Monte).
+"""BEQRM — Belief-based Epistemic Q-Learning for Reward Machines (Three-Card Monte).
 
 Maintains Q-tables indexed by (env_state, rm_state).
 Only the current RM state's Q-values are updated per step.
